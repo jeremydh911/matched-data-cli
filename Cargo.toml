@@ -13,7 +13,7 @@ hpke = { version = "0.8.0", default-features = false, features = [
     "serde_impls",
 ] }
 radix64 = "0.6.2"
-rand = "0.8.4"
+rand = "0.9.3"
 serde = { version = "1.0.130", features = ["derive"] }
 serde_json = "1.0.68"
 
